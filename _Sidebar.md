@@ -1,6 +1,6 @@
 # Pokygon Wiki
-* [**Getting started**](https://github.com/KaiserKrister/Pokygon/wiki/Getting-started)
 * [**Rules**](https://github.com/KaiserKrister/Pokygon/wiki/Getting-started)
+* [**Getting started**](https://github.com/KaiserKrister/Pokygon/wiki/Getting-started)
 * [**Claiming land**](https://github.com/KaiserKrister/Pokygon/wiki/Getting-started)
 * [**Social media/Streamer rank**](https://github.com/KaiserKrister/Pokygon/wiki/Getting-started)
 # Gym Leaders

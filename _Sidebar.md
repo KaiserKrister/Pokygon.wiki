@@ -12,3 +12,4 @@
 * [**Unqiue Locations**](https://github.com/KaiserKrister/Pokygon/wiki/Getting-started)
 # Misc
 * [**Commands**](https://github.com/KaiserKrister/Pokygon/wiki/Getting-started)
+* [**Installation Guide**](https://github.com/KaiserKrister/Pokygon/wiki/Getting-started)

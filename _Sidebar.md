@@ -5,6 +5,7 @@
 * [**Social media/Streamer rank**](https://github.com/KaiserKrister/Pokygon/wiki/Getting-started)
 # Gym Leaders
 * [**How to fight a Gym Leader**](https://github.com/KaiserKrister/Pokygon/wiki/Getting-started)
+* [**Gym Rules**](https://github.com/KaiserKrister/Pokygon/wiki/Getting-started)
 * [**Apply for being a Gym Leader**](https://github.com/KaiserKrister/Pokygon/wiki/Getting-started)
 # Significant Locations
 * [**Caves**](https://github.com/KaiserKrister/Pokygon/wiki/Getting-started)

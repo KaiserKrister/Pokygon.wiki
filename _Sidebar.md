@@ -13,3 +13,4 @@
 # Misc
 * [**Commands**](https://github.com/KaiserKrister/Pokygon/wiki/Getting-started)
 * [**Installation Guide**](https://github.com/KaiserKrister/Pokygon/wiki/Getting-started)
+* [**Player commands**](https://github.com/KaiserKrister/Pokygon/wiki/Getting-started)
